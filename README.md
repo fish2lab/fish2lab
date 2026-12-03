@@ -5,6 +5,9 @@
 <p><sub>🎓 Security PhD @ BJTU · Beijing · RSI / Agent Security</sub></p>
 
 <p>
+  吾尝终日而思矣，不如 AI 须臾之所学也；<br>  
+  吾尝跂而望矣，不如 AI 一问之博见也。<br>
+
   研究递归自我改进（RSI）与 agent 安全，<br>
   纯代码Touhou视频， agent 插件和小玩具。<br>
   中画幅摄影，GFX100s & GF45 <br>
